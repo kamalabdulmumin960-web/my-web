@@ -1,0 +1,42 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(216, 193, 164);
+}
+.nav{
+    background-color: rgb(201, 105, 36);
+}
+img{
+    height: 50px;
+    margin: 15px;
+}
+ul{
+    list-style-type: inline;
+    display: flex;
+    justify-content: space-around;
+
+}
+ul li{
+    display: inline;
+    margin-top: 30px;
+    cursor: pointer;
+}
+ul li:hover{
+    color: pink;
+}
+.hero{
+    background-image:url(../../Downloads/image3.jpg) ;
+    background-size:cover ;
+    background-repeat: no-repeat ;
+    height: 800px ;
+}
+h1{
+    text-align: center;
+    color: black;
+}
+p{
+    color: black;
+    text-align: center;
+}
